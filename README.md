@@ -1,302 +1,320 @@
-<!--
-  LAKSHAN // DIGITAL IDENTITY
-  Theme: Neon Green × Electric Cyan
-  Repository: lakshankrr2007-debug
--->
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:07110F,50:102C25,100:07110F&height=260&section=header&text=LAKSHAN&fontSize=90&fontColor=65FFB2&fontAlignY=42&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20IN%20THE%20MAKING&descSize=14&descColor=9BAFA8&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:07110F,50:102C25,100:07110F\&height=260\&section=header\&text=LAKSHAN\&fontSize=90\&fontColor=65FFB2\&fontAlignY=42\&animation=fadeIn\&desc=SOFTWARE%20ENGINEER%20IN%20THE%20MAKING\&descSize=14\&descColor=9BAFA8\&descAlignY=65)" width="100%"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=050810&height=220&section=header&text=LAKSHAN&fontSize=82&fontColor=39FF88&animation=fadeIn&fontAlignY=42&desc=ENGINEERING%20THE%20NEXT%20IDEA&descSize=15&descColor=00E5FF&descAlignY=67" />
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=800&color=39FF88&center=true&vCenter=true&width=700&lines=HELLO%2C+WORLD.+I'M+LAKSHAN.;I+BUILD.+I+BREAK.+I+LEARN.;EXPLORING+THE+WORLD+OF+AI.;TURNING+COMPLEX+IDEAS+INTO+CODE.;THE+NEXT+PROJECT+STARTS+HERE..." />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=17&duration=2800&pause=1000&color=65FFB2&center=true&vCenter=true&width=650&lines=Curiosity+is+my+starting+point.;Code+is+my+creative+medium.;Building+intelligent+things.;Exploring+what+comes+next](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=400\&size=17\&duration=2800\&pause=1000\&color=65FFB2\&center=true\&vCenter=true\&width=650\&lines=Curiosity+is+my+starting+point.;Code+is+my+creative+medium.;Building+intelligent+things.;Exploring+what+comes+next)." />
 
-<br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/IDENTITY-DEVELOPER-39FF88?style=for-the-badge&labelColor=050810"/>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-00E5FF?style=for-the-badge&labelColor=050810"/>
-<img src="https://img.shields.io/badge/MODE-CREATIVE-39FF88?style=for-the-badge&labelColor=050810"/>
+\<sub>COMPUTER SCIENCE  ·  ARTIFICIAL INTELLIGENCE  ·  ENGINEERING\</sub>
 
-<br/><br/>
+\<br/>\<br/>
 
-<a href="#about"><img src="https://img.shields.io/badge/ABOUT-00E5FF?style=flat-square&labelColor=050810"/></a>
-<a href="#arsenal"><img src="https://img.shields.io/badge/ARSENAL-39FF88?style=flat-square&labelColor=050810"/></a>
-<a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-00E5FF?style=flat-square&labelColor=050810"/></a>
-<a href="#analytics"><img src="https://img.shields.io/badge/ANALYTICS-39FF88?style=flat-square&labelColor=050810"/></a>
-<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-00E5FF?style=flat-square&labelColor=050810"/></a>
+[GitHub](https://github.com/lakshankrr2007-debug)   /   [Repositories](https://github.com/lakshankrr2007-debug?tab=repositories)   /   [Explore my work](#selected-work)
 
-</div>
+\<br/>
+
+\<img src="[https://img.shields.io/badge/BASED_IN-INDIA-65FFB2?style=flat-square&labelColor=07110F](https://img.shields.io/badge/BASED_IN-INDIA-65FFB2?style=flat-square\&labelColor=07110F)" />
+\<img src="[https://img.shields.io/badge/FOCUS-ENGINEERING-65FFB2?style=flat-square&labelColor=07110F](https://img.shields.io/badge/FOCUS-ENGINEERING-65FFB2?style=flat-square\&labelColor=07110F)" />
+\<img src="[https://img.shields.io/badge/MINDSET-ALWAYS_CURIOUS-65FFB2?style=flat-square&labelColor=07110F](https://img.shields.io/badge/MINDSET-ALWAYS_CURIOUS-65FFB2?style=flat-square\&labelColor=07110F)" />
+
+\</div>
+
+\<br/>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### `INITIALIZING DEVELOPER ENVIRONMENT...`
+## A MIND THAT BUILDS.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=600&lines=%5BOK%5D+Loading+developer+profile...;%5BOK%5D+Connecting+to+GitHub...;%5BOK%5D+Loading+creative+modules...;%5BOK%5D+Ready+to+build." />
+*Not just interested in how technology works.*
 
-</div>
+*Interested in what can be created with it.*
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  LAKSHAN.DEV                                      SYSTEM 001  │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  USER       : Lakshan                                        │
-│  EDUCATION  : B.Tech Computer Science                        │
-│  INSTITUTE  : Amrita Vishwa Vidyapeetham                     │
-│  LOCATION   : India                                          │
-│  INTERESTS  : AI / SYSTEMS / SOFTWARE ENGINEERING            │
-│                                                              │
-│  CURRENT MISSION:                                            │
-│  Build things that make technology more intelligent.        │
-│                                                              │
-│  [ SYSTEM ONLINE ]                         [ READY TO BUILD ] │
-└──────────────────────────────────────────────────────────────┘
-```
+\</div>
 
-<a id="about"></a>
+\<br/>
 
-## `01 // THE HUMAN BEHIND THE CODE`
+## 01   /   THE PERSON
 
-<img align="right" width="190" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+I'm Lakshan, a Computer Science student at **Amrita Vishwa Vidyapeetham**, interested in building software, understanding intelligent systems, and exploring the engineering behind modern technology.
 
-I'm a Computer Science student who enjoys exploring what's possible with technology.
+I enjoy moving between different layers of computer science — from algorithms and networks to databases, AI, and desktop applications.
 
-I like going beyond simply writing code — understanding how systems work, experimenting with ideas, solving challenging problems, and building software that has a purpose.
+I believe the best way to understand technology is to build with it.
 
-My interests live at the intersection of:
+\<br/>
 
-- Artificial Intelligence and intelligent applications.
-- Data Structures and Algorithms.
-- Computer Networks and operating systems.
-- Backend engineering and database architecture.
-- Robotics and desktop automation.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**My approach:** Don't just learn a technology. Build something with it.
+**EDUCATION**
 
-<br clear="right"/>
+B.Tech · Computer Science & Engineering
 
----
+Amrita Vishwa Vidyapeetham
 
-<a id="arsenal"></a>
+\</td>
+\<td width="50%" valign="top">
 
-## `02 // THE TECHNOLOGY ARSENAL`
+**CURRENT INTERESTS**
 
-<div align="center">
+Artificial Intelligence
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java&theme=dark" />
+Systems & Software Engineering
 
-**PROGRAMMING**
+Computer Science Fundamentals
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,linux,git,github,vscode,matlab&theme=dark" />
-
-**TOOLS & ENVIRONMENTS**
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-</div>
-
-<details>
-<summary><b>⌁ What I'm exploring</b></summary>
-
-| Domain | Exploration |
-|:---|:---|
-| AI | Gemini API and intelligent applications |
-| Computer Science | DSA and algorithmic problem solving |
-| Robotics | ROS 2 |
-| Databases | PostgreSQL and pgvector |
-| Systems | Linux and computer architecture |
-| Development | Backend engineering and desktop applications |
-
-</details>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<a id="projects"></a>
+## 02   /   MY TECHNOLOGY UNIVERSE
 
-## `03 // THE PROJECT LAB`
+\<div align="center">
 
-<div align="center">
+\<sub>THE TOOLS I USE AND THE TECHNOLOGIES I EXPLORE\</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=IDEAS+INTO+IMPLEMENTATIONS.;EXPERIMENTS+INTO+PROJECTS.;BUILDING+WHAT'S+NEXT." />
+\<br/>\<br/>
 
-</div>
+**01 — PROGRAMMING**
 
-### 01. JARVIS — AI Desktop Assistant
+\<img src="[https://skillicons.dev/icons?i=cpp,python,java,js,html,css&theme=dark](https://skillicons.dev/icons?i=cpp,python,java,js,html,css\&theme=dark)" />
 
-<img align="right" width="105" src="https://img.shields.io/badge/AI-ASSISTANT-39FF88?style=for-the-badge&labelColor=050810"/>
+\<br/>\<br/>
 
-A personal AI-powered desktop assistant designed to interact with the desktop, launch applications, and help manage system workflows.
+**02 — DEVELOPMENT ENVIRONMENT**
 
-**Exploring:** Gemini API · Python · Desktop UI · System Integration
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,postgres,matlab&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,postgres,matlab\&theme=dark)" />
 
-<br clear="right"/>
+\<br/>\<br/>
 
-### 02. Campus Knowledge OS
+**03 — AREAS OF EXPLORATION**
 
-<img align="right" width="105" src="https://img.shields.io/badge/KNOWLEDGE-ENGINE-00E5FF?style=for-the-badge&labelColor=050810"/>
+\<img src="[https://img.shields.io/badge/GENERATIVE_AI-65FFB2?style=for-the-badge&labelColor=102C25](https://img.shields.io/badge/GENERATIVE_AI-65FFB2?style=for-the-badge\&labelColor=102C25)"/>
+\<img src="[https://img.shields.io/badge/ROS_2-65FFB2?style=for-the-badge&labelColor=102C25](https://img.shields.io/badge/ROS_2-65FFB2?style=for-the-badge\&labelColor=102C25)"/>
+\<img src="[https://img.shields.io/badge/DATABASES-65FFB2?style=for-the-badge&labelColor=102C25](https://img.shields.io/badge/DATABASES-65FFB2?style=for-the-badge\&labelColor=102C25)"/>
+\<img src="[https://img.shields.io/badge/COMPUTER_NETWORKS-65FFB2?style=for-the-badge&labelColor=102C25](https://img.shields.io/badge/COMPUTER_NETWORKS-65FFB2?style=for-the-badge\&labelColor=102C25)"/>
 
-Working on the backend and database foundation of a campus knowledge platform.
-
-**Exploring:** PostgreSQL · pgvector · Document Processing · Search & Retrieval
-
-<br clear="right"/>
-
-### 03. CampusPulse IQ
-
-<img align="right" width="105" src="https://img.shields.io/badge/INNOVATION-CAMPUS-39FF88?style=for-the-badge&labelColor=050810"/>
-
-An AI-focused campus innovation concept designed around smarter campus experiences and useful digital capabilities.
-
-**Focus:** AI · Innovation · Campus Technology
-
-<br clear="right"/>
-
-### 04. Learn2Earn
-
-<img align="right" width="105" src="https://img.shields.io/badge/BUILD-LEARN-00E5FF?style=for-the-badge&labelColor=050810"/>
-
-A learning-focused software development project.
-
-**Focus:** Software Development · Practical Implementation
-
-<br clear="right"/>
-
-<div align="center">
-
-[![Explore repositories](https://img.shields.io/badge/OPEN_PROJECT_DATABASE-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/lakshankrr2007-debug?tab=repositories)
-
-</div>
+\</div>
 
 ---
 
-## `04 // THE DEVELOPER MINDSET`
+\<a id="selected-work">\</a>
 
-<div align="center">
+## 03   /   SELECTED WORK
 
-<img width="100%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+\<sub>IDEAS ARE INTERESTING. IMPLEMENTATIONS ARE BETTER.\</sub>
 
-</div>
+\<br/>
 
-<details>
-<summary><b>01 — How I approach problems</b></summary>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-- Understand the problem before choosing the solution.
-- Break complex systems into smaller components.
-- Experiment, test, and improve.
-- Focus on understanding rather than memorizing.
+### 01. JARVIS
 
-</details>
+**Personal AI Desktop Assistant**
 
-<details>
-<summary><b>02 — What drives my curiosity</b></summary>
+An intelligent desktop assistant designed to connect AI capabilities with everyday desktop workflows.
 
-- How do intelligent systems make decisions?
-- How do operating systems manage resources?
-- How do networks communicate?
-- How can software solve real-world problems?
+`GEMINI API` `PYTHON` `DESKTOP UI`
 
-</details>
+\<br/>
 
-<details>
-<summary><b>03 — My next exploration targets</b></summary>
+\<a href="[https://github.com/lakshankrr2007-debug?tab=repositories](https://github.com/lakshankrr2007-debug?tab=repositories)">EXPLORE PROJECTS ↗\</a>
 
-- AI agents and intelligent automation.
-- Distributed systems.
-- Advanced backend architecture.
-- Robotics and autonomous systems.
-- Operating systems and computer architecture.
+\</td>
+\<td width="50%" valign="top">
 
-</details>
+### 02. CAMPUS KNOWLEDGE OS
 
----
+**Campus Knowledge Platform**
 
-<a id="analytics"></a>
+Building the backend and database foundation for organizing and retrieving campus knowledge.
 
-## `05 // GITHUB COMMAND CENTER`
+`POSTGRESQL` `PGVECTOR` `BACKEND`
 
-<div align="center">
+\<br/>
 
-### CONTRIBUTION OVERVIEW
+\<a href="[https://github.com/lakshankrr2007-debug?tab=repositories](https://github.com/lakshankrr2007-debug?tab=repositories)">EXPLORE PROJECTS ↗\</a>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshankrr2007-debug&bg_color=050810&color=39FF88&line=00E5FF&point=FFFFFF&area=true&area_color=39FF88&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE"/>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-<br/>
+### 03. CAMPUSPULSE IQ
 
-### GITHUB PERFORMANCE
+**Campus Innovation Concept**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lakshankrr2007-debug&show_icons=true&hide_border=true&bg_color=050810&title_color=39FF88&icon_color=00E5FF&text_color=E6EDF3&rank_icon=github"/>
+An AI-oriented campus innovation concept focused on smarter digital experiences.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshankrr2007-debug&layout=compact&hide_border=true&bg_color=050810&title_color=39FF88&text_color=E6EDF3"/>
+`AI` `INNOVATION` `CAMPUS TECH`
 
-<br/><br/>
+\<br/>
 
-### STREAK MONITOR
+\<a href="[https://github.com/lakshankrr2007-debug?tab=repositories](https://github.com/lakshankrr2007-debug?tab=repositories)">EXPLORE PROJECTS ↗\</a>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=lakshankrr2007-debug&theme=dark&hide_border=true&background=050810&ring=39FF88&fire=00E5FF&currStreakLabel=39FF88"/>
+\</td>
+\<td width="50%" valign="top">
 
-</div>
+### 04. LEARN2EARN
 
----
+**Learning-focused Software Project**
 
-## `06 // CONTRIBUTION ENERGY`
+A software development project centered around learning and practical implementation.
 
-<div align="center">
+`SOFTWARE` `DEVELOPMENT` `LEARNING`
 
-<img src="https://komarev.com/ghpvc/?username=lakshankrr2007-debug&style=for-the-badge&color=39FF88&label=VISITORS" />
+\<br/>
 
-<br/><br/>
+\<a href="[https://github.com/lakshankrr2007-debug?tab=repositories](https://github.com/lakshankrr2007-debug?tab=repositories)">EXPLORE PROJECTS ↗\</a>
 
-**Every contribution is another step forward.**
+\</td>
+\</tr>
+\</table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=CONSISTENCY+OVER+PERFECTION.;ONE+COMMIT+AT+A+TIME.;KEEP+BUILDING.+KEEP+EVOLVING." />
+\<div align="center">
 
-</div>
+
+
+\</div>
 
 ---
 
-<a id="connect"></a>
+## 04   /   WHAT INTERESTS ME
 
-## `07 // ESTABLISH CONNECTION`
+\<table> \<tr> \<td width="33%" align="center">
 
-<div align="center">
+### AI
 
-### HAVE AN IDEA? LET'S CONNECT.
+Intelligent applications, AI agents, and automation.
 
-I'm always interested in exploring technology, discussing interesting projects, and learning from other developers.
+\</td> \<td width="33%" align="center">
 
-<br/>
+### SYSTEMS
 
-<a href="https://github.com/lakshankrr2007-debug">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-39FF88?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+Operating systems, networking, and architecture.
 
-<br/><br/>
+\</td> \<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/OPEN_TO-LEARNING_&_COLLABORATION-00E5FF?style=for-the-badge&labelColor=050810"/>
+### ENGINEERING
 
-<br/><br/>
+Algorithms, databases, and backend development.
 
-</div>
+\</td> \</tr> \</table>
+
+\<details> \<summary>\<b>More about my technical interests\</b>\</summary>
+
+- Understanding how intelligent applications are designed.
+- Exploring the internals of computer systems.
+- Building useful desktop and backend applications.
+- Learning robotics through ROS 2.
+- Solving algorithmic problems using fundamental concepts.
+- Exploring scalable data storage and retrieval.
+
+\</details>
 
 ---
 
-<div align="center">
+## 05   /   GITHUB — BEHIND THE COMMITS
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,50:073B38,100:00E5FF&height=150&section=footer&animation=fadeIn"/>
+\<div align="center">
 
-### `END OF TRANSMISSION.`
+\<sub>MY DEVELOPMENT ACTIVITY, OPEN SOURCE WORK AND LANGUAGE DISTRIBUTION\</sub>
 
-**THE JOURNEY DOESN'T END HERE.**
+\<br/>\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=39FF88&center=true&vCenter=true&width=500&lines=THINK+DIFFERENTLY.;BUILD+FEARLESSLY.;STAY+CURIOUS." />
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=lakshankrr2007-debug&bg_color=07110F&color=65FFB2&line=65FFB2&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20JOURNEY](https://github-readme-activity-graph.vercel.app/graph?username=lakshankrr2007-debug\&bg_color=07110F\&color=65FFB2\&line=65FFB2\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=THE%20CONTRIBUTION%20JOURNEY)"/>
 
-<sub>Designed & engineered by Lakshan · 2026</sub>
+\<br/>\<br/>
 
-</div>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=lakshankrr2007-debug&show_icons=true&hide_border=true&bg_color=07110F&title_color=65FFB2&icon_color=65FFB2&text_color=D5E5DD](https://github-readme-stats.vercel.app/api?username=lakshankrr2007-debug\&show_icons=true\&hide_border=true\&bg_color=07110F\&title_color=65FFB2\&icon_color=65FFB2\&text_color=D5E5DD)"/>
+
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=lakshankrr2007-debug&layout=compact&hide_border=true&bg_color=07110F&title_color=65FFB2&text_color=D5E5DD](https://github-readme-stats.vercel.app/api/top-langs/?username=lakshankrr2007-debug\&layout=compact\&hide_border=true\&bg_color=07110F\&title_color=65FFB2\&text_color=D5E5DD)"/>
+
+\<br/>\<br/>
+
+\<img width="80%" src="[https://streak-stats.demolab.com?user=lakshankrr2007-debug&theme=dark&hide_border=true&background=07110F&ring=65FFB2&fire=65FFB2&currStreakLabel=65FFB2](https://streak-stats.demolab.com?user=lakshankrr2007-debug\&theme=dark\&hide_border=true\&background=07110F\&ring=65FFB2\&fire=65FFB2\&currStreakLabel=65FFB2)"/>
+
+\</div>
+
+---
+
+## 06   /   A LITTLE MORE
+
+\<details>
+\<summary>\<b>MY PHILOSOPHY\</b>\</summary>
+
+Understand the fundamentals.
+
+Question existing approaches.
+
+Experiment with different solutions.
+
+Build something meaningful.
+
+Keep improving.
+
+\</details>
+
+\<details>
+\<summary>\<b>WHAT I'M LEARNING\</b>\</summary>
+
+- AI-powered applications with Gemini.
+- ROS 2 and robotics.
+- Backend and database architecture.
+- Data structures and algorithms.
+- Computer systems and networking.
+
+\</details>
+
+\<details>
+\<summary>\<b>WHAT'S NEXT?\</b>\</summary>
+
+More experimentation. More engineering. More ambitious projects.
+
+There is always another system to understand and another idea to bring to life.
+
+\</details>
+
+---
+
+## 07   /   LET'S CONNECT
+
+\<div align="center">
+
+### GOOD IDEAS GET BETTER WHEN SHARED.
+
+Interested in technology, software, AI, and building interesting things?
+
+Let's connect.
+
+\<br/>
+
+\<a href="[https://github.com/lakshankrr2007-debug](https://github.com/lakshankrr2007-debug)">
+\<img src="[https://img.shields.io/badge/GITHUB-FOLLOW_MY_JOURNEY-65FFB2?style=for-the-badge&logo=github&logoColor=07110F&labelColor=102C25](https://img.shields.io/badge/GITHUB-FOLLOW_MY_JOURNEY-65FFB2?style=for-the-badge\&logo=github\&logoColor=07110F\&labelColor=102C25)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=lakshankrr2007-debug&style=flat-square&color=65FFB2&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=lakshankrr2007-debug\&style=flat-square\&color=65FFB2\&label=PROFILE+VISITORS)"/>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:07110F,50:102C25,100:65FFB2&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:07110F,50:102C25,100:65FFB2\&height=130\&section=footer)"/>
+
+\<sub>DESIGNED WITH CURIOSITY. BUILT WITH CODE.\</sub>
+
+\<br/>
+
+**LAKSHAN © 2026**
+
+\</div>
